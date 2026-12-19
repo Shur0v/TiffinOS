@@ -1,0 +1,6 @@
+{
+  "name": "TiffinOS — Bangladesh Catering Operating System",
+  "description": "Region-based multi-role catering management ecosystem for Bangladesh connecting customers, catering vendors, delivery riders, and platform admins with monthly meal calendars, smart cutoffs, shortest-route delivery planning, and demand heatmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
